@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" role="img" aria-labelledby="t d"><title id="t">Wired signal</title><desc id="d">Oscilloscope view of the last 365 days: 933 contributions on 178 active days, longest streak 12 days.</desc>
+
+<style>
+.m{font-family:'Courier New', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}
+@keyframes jr{0%,88%,100%{transform:translate(-3px,0)}90%{transform:translate(-10px,2px)}93%{transform:translate(6px,-2px)}96%{transform:translate(-7px,1px)}}
+@keyframes jc{0%,88%,100%{transform:translate(3px,0)}90%{transform:translate(9px,-2px)}93%{transform:translate(-6px,2px)}96%{transform:translate(7px,-1px)}}
+@keyframes bl{50%{opacity:0}}
+@keyframes den{0%{opacity:0}4%,9%{opacity:1}13%{opacity:0}18%{opacity:1}22%{opacity:0}28%,40%{opacity:1}100%{opacity:.3}}
+@keyframes fin{from{opacity:0}to{opacity:1}}
+@keyframes roll{from{transform:translateY(-120px)}to{transform:translateY(520px)}}
+@keyframes sweep{from{transform:translateX(0)}to{transform:translateX(1080px)}}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+.r{animation:jr 3.4s steps(1) infinite}
+.c{animation:jc 3.4s steps(1) infinite}
+.bl{animation:bl 1s steps(1) infinite}
+.den{animation:den 4.5s linear both}
+.f1{animation:fin .6s ease 1.4s both}
+.f2{animation:fin .6s ease 2.2s both}
+.f3{animation:fin .8s ease 3s both}
+.roll{animation:roll 7s linear infinite}
+.sweep{animation:sweep 6s linear infinite}
+.draw{stroke-dasharray:1;animation:draw 3.2s ease-out both}
+.bar{transform-box:fill-box;transform-origin:bottom;animation:grow .9s ease-out both}
+.pl{animation:pulse 2.4s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+  <pattern id="sls" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1.4" fill="#000" opacity=".55"/></pattern>
+  <radialGradient id="vgs" cx="50%" cy="50%" r="75%"><stop offset="55%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity=".85"/></radialGradient>
+  <radialGradient id="gls" cx="50%" cy="45%" r="60%"><stop offset="0%" stop-color="#5ef2d6" stop-opacity=".10"/><stop offset="60%" stop-color="#ff2a4d" stop-opacity=".04"/><stop offset="100%" stop-color="#000" stop-opacity="0"/></radialGradient>
+  <linearGradient id="rls" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <filter id="nzs" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .5 0"/></filter>
+  <filter id="gws" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="620" fill="#05070b"/>
+<text class="m" x="60" y="52" font-size="14" fill="#5ef2d6" letter-spacing="3">LAYER 05 : DISTORTION</text>
+<text class="m" x="1140" y="52" font-size="12" fill="#7d8798" letter-spacing="2" text-anchor="end">WIRED SIGNAL · LAST 365 DAYS · DEMO DATA</text>
+<g stroke="#2a3140" stroke-width="1"><path d="M60 96H1140M60 304H1140"/><path d="M60 200H1140" stroke-dasharray="3 6"/></g>
+<rect x="915.5" y="96" width="36.6" height="208" fill="#ff2a4d" opacity=".16"/>
+<text class="m" x="915.5" y="90" font-size="12" fill="#ff2a4d">S-1</text>
+<rect x="236.0" y="96" width="24.8" height="208" fill="#ff2a4d" opacity=".16"/>
+<text class="m" x="236.0" y="90" font-size="12" fill="#ff2a4d">S-2</text>
+<rect x="562.4" y="96" width="18.8" height="208" fill="#ff2a4d" opacity=".16"/>
+<text class="m" x="562.4" y="90" font-size="12" fill="#ff2a4d">S-3</text>
+<path class="draw" pathLength="1" d="M60.0 200.0L63.0 200.0L65.9 200.0L68.9 200.0L71.9 228.2L74.8 200.0L77.8 250.4L80.8 200.0L83.7 200.0L86.7 200.0L89.7 228.2L92.6 149.6L95.6 237.4L98.6 171.8L101.5 221.7L104.5 200.0L107.5 237.4L110.4 200.0L113.4 250.4L116.4 200.0L119.3 228.2L122.3 171.8L125.3 200.0L128.2 200.0L131.2 237.4L134.2 200.0L137.1 244.5L140.1 155.5L143.1 200.0L146.0 200.0L149.0 253.1L152.0 200.0L154.9 250.4L157.9 178.3L160.9 200.0L163.8 171.8L166.8 200.0L169.8 200.0L172.7 200.0L175.7 200.0L178.7 233.2L181.6 178.3L184.6 200.0L187.6 200.0L190.5 221.7L193.5 200.0L196.5 200.0L199.5 158.9L202.4 241.1L205.4 200.0L208.4 200.0L211.3 149.6L214.3 200.0L217.3 200.0L220.2 200.0L223.2 166.8L226.2 228.2L229.1 200.0L232.1 247.6L235.1 200.0L238.0 262.6L241.0 144.3L244.0 258.1L246.9 146.9L249.9 258.1L252.9 135.2L255.8 268.8L258.8 127.3L261.8 200.0L264.7 144.3L267.7 200.0L270.7 200.0L273.6 200.0L276.6 200.0L279.6 200.0L282.5 171.8L285.5 200.0L288.5 200.0L291.4 200.0L294.4 200.0L297.4 200.0L300.3 200.0L303.3 200.0L306.3 144.3L309.2 200.0L312.2 200.0L315.2 200.0L318.1 178.3L321.1 200.0L324.1 146.9L327.0 233.2L330.0 200.0L333.0 221.7L335.9 171.8L338.9 200.0L341.9 200.0L344.8 200.0L347.8 178.3L350.8 221.7L353.7 200.0L356.7 244.5L359.7 171.8L362.6 233.2L365.6 178.3L368.6 244.5L371.5 200.0L374.5 221.7L377.5 200.0L380.4 200.0L383.4 200.0L386.4 200.0L389.3 200.0L392.3 228.2L395.3 178.3L398.2 228.2L401.2 200.0L404.2 237.4L407.1 200.0L410.1 200.0L413.1 200.0L416.0 200.0L419.0 178.3L422.0 200.0L424.9 200.0L427.9 244.5L430.9 149.6L433.8 200.0L436.8 200.0L439.8 241.1L442.7 178.3L445.7 228.2L448.7 155.5L451.6 200.0L454.6 200.0L457.6 237.4L460.5 200.0L463.5 200.0L466.5 155.5L469.5 200.0L472.4 200.0L475.4 200.0L478.4 200.0L481.3 221.7L484.3 178.3L487.3 247.6L490.2 200.0L493.2 200.0L496.2 200.0L499.1 221.7L502.1 166.8L505.1 200.0L508.0 158.9L511.0 200.0L514.0 200.0L516.9 200.0L519.9 178.3L522.9 200.0L525.8 200.0L528.8 200.0L531.8 166.8L534.7 233.2L537.7 200.0L540.7 200.0L543.6 200.0L546.6 200.0L549.6 200.0L552.5 221.7L555.5 152.4L558.5 200.0L561.4 200.0L564.4 250.4L567.4 144.3L570.3 250.4L573.3 125.5L576.3 255.7L579.2 122.0L582.2 200.0L585.2 162.6L588.1 228.2L591.1 200.0L594.1 244.5L597.0 200.0L600.0 200.0L603.0 200.0L605.9 255.7L608.9 162.6L611.9 200.0L614.8 200.0L617.8 200.0L620.8 178.3L623.7 200.0L626.7 166.8L629.7 200.0L632.6 155.5L635.6 233.2L638.6 144.3L641.5 200.0L644.5 200.0L647.5 247.6L650.4 166.8L653.4 200.0L656.4 200.0L659.3 200.0L662.3 200.0L665.3 200.0L668.2 200.0L671.2 200.0L674.2 200.0L677.1 200.0L680.1 155.5L683.1 200.0L686.0 200.0L689.0 237.4L692.0 162.6L694.9 228.2L697.9 200.0L700.9 200.0L703.8 171.8L706.8 200.0L709.8 200.0L712.7 221.7L715.7 155.5L718.7 200.0L721.6 200.0L724.6 200.0L727.6 200.0L730.5 200.0L733.5 200.0L736.5 221.7L739.5 200.0L742.4 253.1L745.4 162.6L748.4 200.0L751.3 162.6L754.3 200.0L757.3 200.0L760.2 237.4L763.2 166.8L766.2 200.0L769.1 200.0L772.1 200.0L775.1 200.0L778.0 200.0L781.0 200.0L784.0 241.1L786.9 158.9L789.9 237.4L792.9 200.0L795.8 200.0L798.8 200.0L801.8 228.2L804.7 162.6L807.7 233.2L810.7 200.0L813.6 253.1L816.6 200.0L819.6 247.6L822.5 200.0L825.5 233.2L828.5 200.0L831.4 200.0L834.4 200.0L837.4 200.0L840.3 200.0L843.3 237.4L846.3 200.0L849.2 221.7L852.2 200.0L855.2 228.2L858.1 178.3L861.1 228.2L864.1 166.8L867.0 221.7L870.0 158.9L873.0 221.7L875.9 200.0L878.9 228.2L881.9 200.0L884.8 221.7L887.8 149.6L890.8 200.0L893.7 200.0L896.7 200.0L899.7 158.9L902.6 221.7L905.6 200.0L908.6 200.0L911.5 200.0L914.5 200.0L917.5 155.5L920.4 272.7L923.4 137.4L926.4 255.7L929.3 125.5L932.3 270.8L935.3 129.2L938.2 262.6L941.2 123.7L944.2 264.8L947.1 123.7L950.1 253.1L953.1 200.0L956.0 237.4L959.0 171.8L962.0 200.0L964.9 200.0L967.9 200.0L970.9 200.0L973.8 200.0L976.8 171.8L979.8 221.7L982.7 152.4L985.7 228.2L988.7 200.0L991.6 221.7L994.6 200.0L997.6 200.0L1000.5 200.0L1003.5 233.2L1006.5 200.0L1009.5 221.7L1012.4 171.8L1015.4 221.7L1018.4 200.0L1021.3 200.0L1024.3 152.4L1027.3 200.0L1030.2 158.9L1033.2 250.4L1036.2 162.6L1039.1 200.0L1042.1 144.3L1045.1 250.4L1048.0 200.0L1051.0 200.0L1054.0 178.3L1056.9 200.0L1059.9 162.6L1062.9 200.0L1065.8 200.0L1068.8 233.2L1071.8 200.0L1074.7 200.0L1077.7 200.0L1080.7 200.0L1083.6 146.9L1086.6 200.0L1089.6 171.8L1092.5 228.2L1095.5 200.0L1098.5 228.2L1101.4 171.8L1104.4 233.2L1107.4 178.3L1110.3 255.7L1113.3 200.0L1116.3 228.2L1119.2 162.6L1122.2 233.2L1125.2 171.8L1128.1 228.2L1131.1 171.8L1134.1 233.2L1137.0 152.4L1140.0 241.1" fill="none" stroke="#5ef2d6" stroke-width="1.4" stroke-linejoin="round" filter="url(#gws)"/>
+<rect class="sweep" x="60" y="96" width="2" height="208" fill="#5ef2d6" opacity=".5"/>
+<text class="m" x="60" y="324" font-size="11" fill="#7d8798">2025-12-20</text>
+<text class="m" x="1140" y="324" font-size="11" fill="#7d8798" text-anchor="end">2026-12-19</text>
+<rect x="60" y="340" width="205" height="78" fill="none" stroke="#2a3140"/>
+<path d="M60 340h12M60 340v12" stroke="#5ef2d6" stroke-width="2"/>
+<text class="m" x="76" y="380" font-size="30" font-weight="700" fill="#e6ebf2" filter="url(#gws)">933</text>
+<text class="m" x="76" y="402" font-size="11" fill="#7d8798" letter-spacing="2">CONTRIBUTIONS / 365D</text>
+<rect x="275" y="340" width="205" height="78" fill="none" stroke="#2a3140"/>
+<path d="M275 340h12M275 340v12" stroke="#5ef2d6" stroke-width="2"/>
+<text class="m" x="291" y="380" font-size="30" font-weight="700" fill="#e6ebf2" filter="url(#gws)">178</text>
+<text class="m" x="291" y="402" font-size="11" fill="#7d8798" letter-spacing="2">ACTIVE DAYS</text>
+<rect x="490" y="340" width="205" height="78" fill="none" stroke="#2a3140"/>
+<path d="M490 340h12M490 340v12" stroke="#5ef2d6" stroke-width="2"/>
+<text class="m" x="506" y="380" font-size="30" font-weight="700" fill="#e6ebf2" filter="url(#gws)">12d</text>
+<text class="m" x="506" y="402" font-size="11" fill="#7d8798" letter-spacing="2">LONGEST STREAK</text>
+<rect x="60" y="430" width="205" height="78" fill="none" stroke="#2a3140"/>
+<path d="M60 430h12M60 430v12" stroke="#5ef2d6" stroke-width="2"/>
+<text class="m" x="76" y="470" font-size="30" font-weight="700" fill="#e6ebf2" filter="url(#gws)">0</text>
+<text class="m" x="76" y="492" font-size="11" fill="#7d8798" letter-spacing="2">STARS</text>
+<rect x="275" y="430" width="205" height="78" fill="none" stroke="#2a3140"/>
+<path d="M275 430h12M275 430v12" stroke="#5ef2d6" stroke-width="2"/>
+<text class="m" x="291" y="470" font-size="30" font-weight="700" fill="#e6ebf2" filter="url(#gws)">0</text>
+<text class="m" x="291" y="492" font-size="11" fill="#7d8798" letter-spacing="2">FOLLOWERS</text>
+<rect x="490" y="430" width="205" height="78" fill="none" stroke="#2a3140"/>
+<path d="M490 430h12M490 430v12" stroke="#5ef2d6" stroke-width="2"/>
+<text class="m" x="506" y="470" font-size="30" font-weight="700" fill="#e6ebf2" filter="url(#gws)">1y</text>
+<text class="m" x="506" y="492" font-size="11" fill="#7d8798" letter-spacing="2">ON GITHUB</text>
+<text class="m" x="755" y="352" font-size="11" fill="#7d8798" letter-spacing="2">LOAD BY WEEKDAY · PEAK FRI</text>
+<rect class="bar" style="animation-delay:0.0s" x="755" y="385.5" width="38" height="82.5" fill="#5ef2d6" opacity="0.7"/>
+<text class="m" x="774" y="486" font-size="11" fill="#7d8798" text-anchor="middle">MON</text>
+<rect class="bar" style="animation-delay:0.1s" x="810" y="403.6" width="38" height="64.4" fill="#5ef2d6" opacity="0.7"/>
+<text class="m" x="829" y="486" font-size="11" fill="#7d8798" text-anchor="middle">TUE</text>
+<rect class="bar" style="animation-delay:0.2s" x="865" y="384.0" width="38" height="84.0" fill="#5ef2d6" opacity="0.7"/>
+<text class="m" x="884" y="486" font-size="11" fill="#7d8798" text-anchor="middle">WED</text>
+<rect class="bar" style="animation-delay:0.3s" x="920" y="395.8" width="38" height="72.2" fill="#5ef2d6" opacity="0.7"/>
+<text class="m" x="939" y="486" font-size="11" fill="#7d8798" text-anchor="middle">THU</text>
+<rect class="bar" style="animation-delay:0.4s" x="975" y="368.0" width="38" height="100.0" fill="#ff2a4d" opacity="1"/>
+<text class="m" x="994" y="486" font-size="11" fill="#7d8798" text-anchor="middle">FRI</text>
+<rect class="bar" style="animation-delay:0.5s" x="1030" y="419.5" width="38" height="48.5" fill="#5ef2d6" opacity="0.7"/>
+<text class="m" x="1049" y="486" font-size="11" fill="#7d8798" text-anchor="middle">SAT</text>
+<rect class="bar" style="animation-delay:0.6s" x="1085" y="438.6" width="38" height="29.4" fill="#5ef2d6" opacity="0.7"/>
+<text class="m" x="1104" y="486" font-size="11" fill="#7d8798" text-anchor="middle">SUN</text>
+<text class="m" x="60" y="528" font-size="11" fill="#7d8798" letter-spacing="2">PROTOCOLS · LANGUAGE SHARE BY BYTES</text>
+<rect x="60.0" y="540" width="407.4" height="14" fill="#5ef2d6" opacity=".9"/>
+<rect x="470.4" y="540" width="256.2" height="14" fill="#ff2a4d" opacity=".9"/>
+<rect x="729.6" y="540" width="169.8" height="14" fill="#9b7bff" opacity=".9"/>
+<rect x="902.4" y="540" width="126.6" height="14" fill="#ffb454" opacity=".9"/>
+<rect x="1032.0" y="540" width="105.0" height="14" fill="#7d8798" opacity=".9"/>
+<rect x="60" y="578" width="10" height="10" fill="#5ef2d6"/><text class="m" x="78" y="588" font-size="13" fill="#e6ebf2">Python <tspan fill="#7d8798">38%</tspan></text>
+<rect x="275" y="578" width="10" height="10" fill="#ff2a4d"/><text class="m" x="293" y="588" font-size="13" fill="#e6ebf2">TypeScript <tspan fill="#7d8798">24%</tspan></text>
+<rect x="490" y="578" width="10" height="10" fill="#9b7bff"/><text class="m" x="508" y="588" font-size="13" fill="#e6ebf2">C <tspan fill="#7d8798">16%</tspan></text>
+<rect x="705" y="578" width="10" height="10" fill="#ffb454"/><text class="m" x="723" y="588" font-size="13" fill="#e6ebf2">Shell <tspan fill="#7d8798">12%</tspan></text>
+<rect x="920" y="578" width="10" height="10" fill="#7d8798"/><text class="m" x="938" y="588" font-size="13" fill="#e6ebf2">Java <tspan fill="#7d8798">10%</tspan></text>
+<g stroke="#7d8798" stroke-width="1.5" fill="none" opacity=".7">
+<path d="M18 44V18H44"/><path d="M1156 18H1182V44"/>
+<path d="M18 576V602H44"/><path d="M1156 602H1182V576"/></g>
+
+<rect width="1200" height="620" fill="url(#gls)"/>
+<rect class="roll" width="1200" height="120" fill="url(#rls)"/>
+<rect width="1200" height="620" fill="url(#sls)" opacity=".35"/>
+<rect width="1200" height="620" filter="url(#nzs)" opacity=".07"/>
+<rect width="1200" height="620" fill="url(#vgs)"/>
+</svg>
