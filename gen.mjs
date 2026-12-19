@@ -11,8 +11,7 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 const cfg = {
   login: '403ArkhamS3c',
   name: '403ArkhamS3c',
-  headline: 'Cybersecurity enthusiast · CTF player',
-  sub: 'Informatics student @ University of Muhammadiyah Surakarta',
+  headline: 'Cybersec enthusiast · CTF player',
   intro:
     'I poke at the boundary between systems that are supposed to be closed and the people who connect to them: web and API security, CTFs, and a Linux desktop that is mostly dotfiles held together by stubbornness.',
   now: 'Comparing BOLA mitigation on REST APIs: FastAPI middleware vs Kong API Gateway.',
@@ -22,10 +21,9 @@ const cfg = {
   ],
   // Replace the URLs with your real repos (or delete entries).
   nodes: [
-    ['GrimOS', 'https://github.com/403ArkhamS3c/GrimOS', 'AI-enhanced, local-first Linux environment with its own language.', 'Concept'],
-    ['SiInvKampus', 'https://github.com/403ArkhamS3c/SiInvKampus', 'Campus facility inventory web system.', 'Web'],
-    ['BOOK-LOOP', 'https://github.com/403ArkhamS3c/BOOK-LOOP', 'Web platform for used book exchange.', 'Web'],
-    ['bola-lab', 'https://github.com/403ArkhamS3c/bola-lab', 'BOLA mitigation experiments on REST APIs.', 'Security'],
+    ['Doberman', 'https://github.com/403ArkhamS3c/Doberman.git', 'Network Reconnaissance Toolkit.', 'Security'],
+    ['Cadaver', 'https://github.com/403ArkhamS3c/Cadaver.git', 'Static Malware Analysis Engine.', 'Security'],
+    ['AMAL', 'https://github.com/403ArkhamS3c/AMAL.git', 'Analys Malware with Local LLM.', 'Security'],
   ],
 };
 // --------------------------------
