@@ -27,13 +27,11 @@ I poke at the boundary between systems that are supposed to be closed and the pe
 
 #### Layer 09 : Protocol
 
-- `NODE 01` **[GrimOS](https://github.com/403ArkhamS3c/GrimOS)** · AI-enhanced, local-first Linux environment with its own language.  
-  <sub>Concept</sub>
-- `NODE 02` **[SiInvKampus](https://github.com/403ArkhamS3c/SiInvKampus)** · Campus facility inventory web system.  
-  <sub>Web</sub>
-- `NODE 03` **[BOOK-LOOP](https://github.com/403ArkhamS3c/BOOK-LOOP)** · Web platform for used book exchange.  
-  <sub>Web</sub>
-- `NODE 04` **[bola-lab](https://github.com/403ArkhamS3c/bola-lab)** · BOLA mitigation experiments on REST APIs.  
+- `NODE 01` **[Doberman](https://github.com/403ArkhamS3c/Doberman.git)** · Network Reconnaissance Toolkit.  
+  <sub>Security</sub>
+- `NODE 02` **[Cadaver](https://github.com/403ArkhamS3c/Cadaver.git)** · Static Malware Analysis Engine.  
+  <sub>Security</sub>
+- `NODE 03` **[AMAL](https://github.com/403ArkhamS3c/AMAL.git)** · Analys Malware with Local LLM.  
   <sub>Security</sub>
 
 <p align="center"><img alt="Closing card: See you in the Wired. Thanks for connecting." src="./assets/lain-end.svg" width="100%"></p>
