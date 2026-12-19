@@ -80,7 +80,7 @@ focus
 
 ---
 
-## `> ./stats --theme=wired`
+## `> ./stats`
 
 <div align="center">
 
