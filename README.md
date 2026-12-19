@@ -2,19 +2,6 @@
 
 <img src="banner.svg" alt="403ArkhamS3c, aspiring cybersecurity engineer, connected to the Wired. Glitching green terminal banner." width="100%">
 
-</div>
-
-```text
-[ SYSTEM INITIALIZATION ]........................ OK
-[ CONNECTING TO THE WIRED... ]................... OK
-[ IDENTITY VERIFIED ]
-[ USER         : 403ArkhamS3c ]
-[ ACCESS LEVEL : RESEARCHER (student) ]
-[ STATUS       : learning in public ]
-```
-
----
-
 ## `> whoami`
 
 **403ArkhamS3c**: aspiring cybersecurity engineer.
