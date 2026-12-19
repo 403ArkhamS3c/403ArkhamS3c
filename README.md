@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="403ArkhamS3c, aspiring cybersecurity engineer, connected to the Wired. Glitching green terminal banner." width="100%">
+<img src="banner.svg" alt="403ArkhamS3c, aspiring cybersecurity engineer, connected to the Wired. Glitching green terminal banner." width="100%">
 
 </div>
 
