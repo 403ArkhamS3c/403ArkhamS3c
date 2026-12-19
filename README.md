@@ -1,133 +1,139 @@
-# `403ArkhamS3c` | Cybersecurity & Security Research
+<div align="center">
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:0B0F0E,100:102A24&text=403ArkhamS3c&fontColor=7CFFB2&fontSize=42&fontAlignY=42&desc=Offensive%20Security%20%7C%20Web%20Security%20%7C%20Linux&descAlignY=65&descSize=14&animation=fadeIn" alt="403ArkhamS3c cybersecurity profile banner" width="100%"/>
-</p>
+<img src="assets/banner.svg" alt="403ArkhamS3c, aspiring cybersecurity engineer, connected to the Wired. Glitching green terminal banner." width="100%">
 
-<p align="center">
-  <a href="https://github.com/403ArkhamS3c">
-    <img src="https://img.shields.io/badge/GitHub-403ArkhamS3c-161B22?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <img src="https://img.shields.io/badge/Focus-Cybersecurity-163A2B?style=flat-square&logo=protonvpn&logoColor=7CFFB2" alt="Cybersecurity"/>
-  <img src="https://img.shields.io/badge/Approach-Hands--On-163A2B?style=flat-square&logo=linux&logoColor=7CFFB2" alt="Hands-on learning"/>
-  <img src="https://img.shields.io/badge/Status-Always%20Learning-21262D?style=flat-square" alt="Always learning"/>
-</p>
+</div>
 
 ```text
-┌──(403ArkhamS3c㉿research)-[~/cybersecurity]
-└─$ whoami
-
-Aspiring Cybersecurity Engineer
-Interested in offensive security, web application security,
-Linux internals, and practical vulnerability research.
+[ SYSTEM INITIALIZATION ]........................ OK
+[ CONNECTING TO THE WIRED... ]................... OK
+[ IDENTITY VERIFIED ]
+[ USER         : 403ArkhamS3c ]
+[ ACCESS LEVEL : RESEARCHER (student) ]
+[ STATUS       : learning in public ]
 ```
-
-## `$ whoami`
-
-I'm an Informatics Engineering student working toward a career in cybersecurity.
-
-I learn by exploring how systems work, reproducing security issues in authorized environments, analyzing technical evidence, and documenting what I discover.
-
-My goal is to develop strong fundamentals in offensive security while understanding how vulnerabilities can be validated, explained, and remediated.
-
-- **Primary interest:** Web application security and penetration testing
-- **Exploring:** API security, Linux privilege escalation, and network services
-- **Learning approach:** Hands-on labs, independent research, and technical documentation
-- **Long-term goal:** Become a capable Cybersecurity Engineer who understands both attack techniques and defensive implications
-
-> I value reproducible findings, honest documentation, and technical understanding over tool collections or unverified claims.
-
-## `$ cat ./current-focus.md`
-
-| Area | Current learning direction |
-|---|---|
-| Web security | Request analysis, access control, and vulnerability validation |
-| API security | REST API authorization and BOLA testing |
-| Linux security | Permissions, processes, services, and privilege escalation |
-| Network security | Service enumeration and protocol fundamentals |
-| Security scripting | Python and Bash for repeatable workflows |
-| Reporting | Evidence-driven findings and practical remediation |
-
-I prioritize understanding the underlying mechanisms rather than relying on automated scanners alone.
-
-## `$ ls ./toolbox`
-
-<p>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/>
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" alt="Kali Linux"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnubash&logoColor=white" alt="Bash"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/HTTP-005571?style=flat-square&logo=fastapi&logoColor=white" alt="HTTP"/>
-</p>
-
-### Security tools
-
-<p>
-  <img src="https://img.shields.io/badge/Nmap-Learning%20%26%20Practice-163A2B?style=flat-square" alt="Nmap"/>
-  <img src="https://img.shields.io/badge/Burp%20Suite-Learning%20%26%20Practice-163A2B?style=flat-square" alt="Burp Suite"/>
-  <img src="https://img.shields.io/badge/ffuf-Learning%20%26%20Practice-163A2B?style=flat-square" alt="ffuf"/>
-  <img src="https://img.shields.io/badge/OWASP%20Top%2010-Study-163A2B?style=flat-square" alt="OWASP Top 10"/>
-</p>
-
-**Note:** These badges describe learning and practice areas, not professional certification or mastery. Update this section to reflect your actual experience.
-
-## `$ cat ./lab-notes.md`
-
-I use authorized training environments to develop practical skills and improve my methodology.
-
-- **Hack The Box:** Hands-on machine and service enumeration practice.
-  
-- **CTF challenges:** Problem-solving and security fundamentals.
-
-My learning notes focus on the reasoning behind each step, what the evidence proves, where my assumptions failed, and what I learned from the exercise.
-
-Write-ups will be published when they are sufficiently documented and do not disclose restricted challenge content, sensitive information, or unauthorized target details.
-
-[Explore my lab notes](comingsoon)
-
-## `$ cat ./currently-learning.md`
-
-- Strengthening web application and REST API security fundamentals.
-- Improving Linux enumeration and privilege-escalation methodology.
-- Writing more reliable Python scripts for security workflows.
-- Developing clearer vulnerability reports with reproducible evidence.
-- Learning to evaluate remediation rather than stopping at initial discovery.
-
-## `$ git log --oneline`
-
-I use GitHub to document my progress, maintain practical projects, and turn hands-on learning into reusable technical knowledge.
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=403ArkhamS3c&show_icons=true&hide_border=true&bg_color=0D1117&title_color=7CFFB2&icon_color=7CFFB2&text_color=C9D1D9" alt="GitHub profile statistics" width="49%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=403ArkhamS3c&layout=compact&hide_border=true&bg_color=0D1117&title_color=7CFFB2&text_color=C9D1D9" alt="Most used programming languages" width="49%"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=403ArkhamS3c&hide_border=true&background=0D1117&ring=7CFFB2&fire=7CFFB2&currStreakLabel=7CFFB2&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak"/>
-</p>
-
-
-
-## `$ connect --with 403ArkhamS3c`
-
-<p align="center">
-  <a href="https://github.com/403ArkhamS3c">
-    <img src="https://img.shields.io/badge/GitHub-Profile-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/>
-  </a>
-  <a href="https://www.linkedin.com/in/satria-hidayat-84aa1341b/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-</p>
-
-Email: `satriamaulana583@gmail.com`
 
 ---
 
-<p align="center">
-  <code>Stay curious. Verify everything. Secure by understanding.</code>
-</p>
+## `> whoami`
 
-<p align="center">
-  <sub>Building skills one investigation at a time.</sub>
-</p>
+**403ArkhamS3c**: aspiring cybersecurity engineer.
+
+Informatics Engineering student at the University of Muhammadiyah Surakarta. I am early in my career. I have no professional security experience yet, and I am working toward a cybersecurity internship. This profile is my workstation: what I am studying, building and breaking (legally).
+
+```text
+focus
+├── offensive security
+├── web application security
+├── malware analysis
+├── linux internals
+├── vulnerability research
+└── security automation
+```
+
+---
+
+## `> cat /wired/current_research`
+
+| Node | Area | Mode |
+|:--|:--|:--|
+| `0x01` | Web Application Security | studying |
+| `0x02` | API Security | studying |
+| `0x03` | Malware Analysis | building ([Cadaver](https://github.com/403ArkhamS3c/Cadaver), [AMAL](https://github.com/403ArkhamS3c/AMAL)) |
+| `0x04` | Reverse Engineering | learning |
+| `0x05` | Linux Security | learning |
+| `0x06` | Security Tool Development | building |
+| `0x07` | AI-assisted Security Research | experimenting |
+
+---
+
+## `> ls ~/projects`
+
+| Project | What it is | Language | Last activity |
+|:--|:--|:--|:--|
+| [**Cadaver**](https://github.com/403ArkhamS3c/Cadaver) | Rust-based malware analysis project | ![lang](https://img.shields.io/github/languages/top/403ArkhamS3c/Cadaver?style=flat-square&labelColor=080B0A&color=00A86B&label=) | ![last commit](https://img.shields.io/github/last-commit/403ArkhamS3c/Cadaver?style=flat-square&labelColor=080B0A&color=66D9D0&label=) |
+| [**AMAL**](https://github.com/403ArkhamS3c/AMAL) | Local LLM for malware analysis | ![lang](https://img.shields.io/github/languages/top/403ArkhamS3c/AMAL?style=flat-square&labelColor=080B0A&color=00A86B&label=) | ![last commit](https://img.shields.io/github/last-commit/403ArkhamS3c/AMAL?style=flat-square&labelColor=080B0A&color=66D9D0&label=) |
+| [**Doberman**](https://github.com/403ArkhamS3c/Doberman) | Security repository, see README inside | ![lang](https://img.shields.io/github/languages/top/403ArkhamS3c/Doberman?style=flat-square&labelColor=080B0A&color=00A86B&label=) | ![last commit](https://img.shields.io/github/last-commit/403ArkhamS3c/Doberman?style=flat-square&labelColor=080B0A&color=66D9D0&label=) |
+| [**WannaCry-Docs**](https://github.com/403ArkhamS3c/WannaCry-Docs) | Documentation of the WannaCry ransomware | ![lang](https://img.shields.io/github/languages/top/403ArkhamS3c/WannaCry-Docs?style=flat-square&labelColor=080B0A&color=00A86B&label=) | ![last commit](https://img.shields.io/github/last-commit/403ArkhamS3c/WannaCry-Docs?style=flat-square&labelColor=080B0A&color=66D9D0&label=) |
+
+<sub>Language and last-activity values are pulled live from GitHub, so they stay accurate without manual edits.</sub>
+
+---
+
+## `> cat ~/toolbox`
+
+| Category | Tools | Honest status |
+|:--|:--|:--|
+| Programming | Python, Rust, Bash | Python: fundamentals. Rust: in use for Cadaver. Bash: working knowledge |
+| Security research | Burp Suite, Nmap | Used in coursework and CTFs |
+| Security research | Wireshark, YARA | Learning |
+| Operating systems | Linux, Arch Linux | Primary environment |
+| Development | Git, Docker | Git: daily. Docker: learning |
+| AI research | Ollama, local LLMs | Experimenting through AMAL |
+
+---
+
+## `> ls /archive/research_logs`
+
+```text
+[ LOG_001 ] Web Security Research
+[ LOG_002 ] Malware Analysis
+[ LOG_003 ] Linux Security
+[ LOG_004 ] Security Tool Development
+[ LOG_005 ] Competitions
+```
+
+| Log | Entry | Status |
+|:--|:--|:--|
+| `LOG_001` | Undergraduate thesis direction: mitigating BOLA in REST APIs (FastAPI middleware vs. Kong API Gateway) | in progress, no public write-up yet |
+| `LOG_002` | [Cadaver](https://github.com/403ArkhamS3c/Cadaver), [AMAL](https://github.com/403ArkhamS3c/AMAL), [WannaCry-Docs](https://github.com/403ArkhamS3c/WannaCry-Docs) | public repositories |
+| `LOG_003` | Linux security notes | entry pending, nothing published yet |
+| `LOG_004` | [Cadaver](https://github.com/403ArkhamS3c/Cadaver), [Doberman](https://github.com/403ArkhamS3c/Doberman) | public repositories |
+| `LOG_005` | CTF participation: POLRI CTF 2026, HackVidia Arkavidia 10.0 | participant, no placements claimed |
+
+---
+
+## `> ./stats --theme=wired`
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=403ArkhamS3c&show_icons=true&hide_border=false&bg_color=080B0A&title_color=00FF9C&text_color=C5D1C8&icon_color=66D9D0&border_color=00A86B&hide_title=false" alt="GitHub stats for 403ArkhamS3c: commits, pull requests, issues and stars" width="49%">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=403ArkhamS3c&layout=compact&bg_color=080B0A&title_color=00FF9C&text_color=C5D1C8&border_color=00A86B" alt="Most used languages across 403ArkhamS3c repositories" width="49%">
+
+<img src="https://streak-stats.demolab.com?user=403ArkhamS3c&background=080B0A&stroke=00A86B&ring=00FF9C&fire=FF3355&currStreakNum=C5D1C8&sideNums=C5D1C8&currStreakLabel=00FF9C&sideLabels=66D9D0&dates=68756D&border=00A86B" alt="Contribution streak statistics for 403ArkhamS3c" width="60%">
+
+</div>
+
+<details>
+<summary><code>[ stats service unreachable? ]</code></summary>
+
+<br>
+
+Third-party stats services occasionally go offline. If the images above are blank, the data is still public:
+
+- [Repositories](https://github.com/403ArkhamS3c?tab=repositories)
+- [Contribution activity](https://github.com/403ArkhamS3c?tab=overview)
+
+</details>
+
+---
+
+## `> ssh lain@the-wired`
+
+```text
+[ ESTABLISHING CONNECTION... ]
+[ HANDSHAKE COMPLETE ]
+```
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-403ArkhamS3c-00FF9C?style=flat-square&logo=github&logoColor=00FF9C&labelColor=080B0A)](https://github.com/403ArkhamS3c)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Satria_Maulana_Hidayat-66D9D0?style=flat-square&logo=linkedin&logoColor=66D9D0&labelColor=080B0A)](https://www.linkedin.com/in/satria-hidayat-84aa1341b/)
+
+<br>
+
+*"Present Day, Present Time."*
+
+<sub>`[ END OF TRANSMISSION ]`</sub>
+
+</div>
