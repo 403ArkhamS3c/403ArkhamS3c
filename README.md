@@ -1,7 +1,7 @@
 <p align="center"><img alt="403ArkhamS3c: Cybersecurity enthusiast · CTF player. Glitching CRT title card in the style of Serial Experiments Lain: power lines, ERROR 403 turning into ACCESS GRANTED." src="./assets/lain-hero.svg" width="100%"></p>
 
 <p align="center"><b>403ArkhamS3c</b> · Cybersecurity enthusiast · CTF player</p>
-<p align="center">[`github`](https://github.com/403ArkhamS3c) · [`linkedin`](https://www.linkedin.com/in/satria-hidayat-84aa1341b/)</p>
+<p align="center">[github](https://github.com/403ArkhamS3c) · [linkedin](https://www.linkedin.com/in/satria-hidayat-84aa1341b/)</p>
 
 #### Layer 01 : Weird
 
